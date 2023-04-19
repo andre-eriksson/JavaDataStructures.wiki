@@ -5,7 +5,7 @@ Welcome to the JavaDataStructures repository wiki! This wiki contains documentat
 JavaDataStructures is a collection of common data structures implemented in Java. These data structures are designed to be easy to use and highly efficient, making them ideal for a wide range of applications.
 
 The current version of JavaDataStructures includes the following data structures:
-* (Fixed Size) Array
+* (Fixed Size) [Array](https://github.com/BeastlyMC956/JavaDataStructures/wiki/Array)
 * Binary Tree
 * Binary Search Tree
 * LinkedList

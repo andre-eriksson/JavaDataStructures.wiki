@@ -8,11 +8,12 @@ The current version of JavaDataStructures includes the following data structures
 * (Fixed Size) [Array](https://github.com/BeastlyMC956/JavaDataStructures/wiki/Array)
 * Binary Tree
 * Binary Search Tree
-* LinkedList
+* [LinkedList](https://github.com/BeastlyMC956/JavaDataStructures/wiki/Linked-List)
 * HashTable
-* Heap (Min- and Max-Heap)
-* Stack
+* [Heap (Min- and Max-Heap)](https://github.com/BeastlyMC956/JavaDataStructures/wiki/Heaps)
+* [Pair](https://github.com/BeastlyMC956/JavaDataStructures/wiki/Pair)
 * Queue
+* Stack
 * Vector
 
 ## Contributing

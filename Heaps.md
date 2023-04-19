@@ -61,19 +61,19 @@ The `MinHeap` class is an implementation of the abstract `Heap` class, where the
 ### Example
 ```java
 // Create a new MaxHeap of integers
-Heap<Integer> maxHeap = new MinHeap<>(10);
+Heap<Integer> minHeap = new MinHeap<>(10);
 
 // Insert elements to the heap
-maxHeap.insert(2);
-maxHeap.insert(7);
-maxHeap.insert(10);
+minHeap.insert(2);
+minHeap.insert(7);
+minHeap.insert(10);
 
-// Prints the max heap
-System.out.println(maxHeap); // output: └─ 2 \n     ├─ 7 \n    └─ 10
+// Prints the min heap
+System.out.println(minHeap); // output: └─ 2 \n     ├─ 7 \n    └─ 10
 
 // Gets the heaps size
-int size = maxHeap.getSize();
+int size = minHeap.getSize();
 System.out.println(size); // output: 3
 
-System.out.println(maxHeap.delete()); // output: 2
+System.out.println(minHeap.delete()); // output: 2
 ```

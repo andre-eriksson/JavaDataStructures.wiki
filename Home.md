@@ -6,8 +6,6 @@ JavaDataStructures is a collection of common data structures implemented in Java
 
 The current version of JavaDataStructures includes the following data structures:
 * (Fixed Size) [Array](https://github.com/BeastlyMC956/JavaDataStructures/wiki/Array)
-* Binary Tree
-* Binary Search Tree
 * [LinkedList](https://github.com/BeastlyMC956/JavaDataStructures/wiki/Linked-List)
 * HashTable
 * [Heap (Min- and Max-Heap)](https://github.com/BeastlyMC956/JavaDataStructures/wiki/Heaps)
